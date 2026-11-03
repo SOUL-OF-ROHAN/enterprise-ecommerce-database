@@ -1,0 +1,41 @@
+{
+  "name": "enterprise-ecommerce-db",
+  "version": "1.0.0",
+  "description": "Enterprise-Level E-Commerce Database Management System with PostgreSQL, Prisma, and TypeScript",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "db:init": "psql -U postgres -d ecommerce_enterprise -f sql/all_in_one_init.sql",
+    "db:test": "psql -U postgres -d ecommerce_enterprise -f tests/database_test_suite.sql"
+  },
+  "keywords": [
+    "postgresql",
+    "database-architecture",
+    "ecommerce",
+    "prisma-orm",
+    "stored-procedures",
+    "plpgsql",
+    "typescript",
+    "express"
+  ],
+  "author": "Enterprise Data Architecture Team",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.9.0",
+    "@types/pg": "^8.11.10",
+    "prisma": "^5.22.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.3"
+  }
+}
