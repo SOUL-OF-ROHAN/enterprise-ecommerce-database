@@ -1,5 +1,10 @@
 # Enterprise E-Commerce Database Management System (EDBMS)
 
+## 📸 Screenshots
+
+### Entity Relationship Diagram (ERD)
+![Entity Relationship Diagram (ERD)](./docs/screenshots/erd-diagram.png)
+
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16.0-blue.svg?logo=postgresql)](https://www.postgresql.org/)
 [![Prisma ORM](https://img.shields.io/badge/Prisma-5.22.0-2D3748.svg?logo=prisma)](https://www.prisma.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6.svg?logo=typescript)](https://www.typescriptlang.org/)
